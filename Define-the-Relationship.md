@@ -20,7 +20,7 @@
 > Message Joshua with summary of work done, plan for Sunday
 
 - Day 4 - Sun 10/31
-> Tasks: Joshua go through repo before standup; finish database and Express
+> Tasks: Joshua go through repo before standup; finish database and Express (MVP finished?); reassess progress and plan tasks for next week
 >
 > 10:30-1: work
 >
@@ -33,13 +33,21 @@
 > 7-10: work
 - Day 5 - Mon 11/1
 > 2-6: work
+> Tasks: 
 - Day 6 - Tue 11/2
 > Nolan mentor mtg 5-6:30
+>
+> Tasks: 
 - Day 7 - Wed 11/3
+> Tasks: 
 - Day 8 - Thu 11/4
+> Tasks: 
 - Day 9 - Fri 11/5
 > Joshua mentor mtg 4-5, or invite to group work?
+> Tasks: 
 - Day 10 - Sat 11/6
+> Tasks: 
+>
 > 10:30-1: work
 >
 > 1-4: break
@@ -50,6 +58,8 @@
 >
 > 7-10: work
 - Day 11 - Sun 11/7 - 
+> Tasks: 
+>
 > 10:30-1: work
 >
 > 1-4: break
@@ -60,7 +70,8 @@
 >
 > 7-10: work
 - Day 12 - Mon 11/8
-> Refactoring
+> Tasks: Refactoring
+>
 > Project due @9pm
 
 ### Communication
@@ -91,7 +102,7 @@
 - If close to finishing a major workflow item (PR, commit, etc.), before break, aim to finish and set up for next work block
 
 ### Feedback
-- DTR check-in every three days (Sat 10/16, Tue 10/19, Fri 10/22)
+- DTR check-in every three days (Sun 10/31, Wed 11/3, Sat 11/6)
 - Check in before each work session regarding things to change/improve to make the partnership better
 
 ### Productive Work
@@ -105,6 +116,3 @@
 ### Project Management Tools
 - GitHub Projects
 - Figma
-
-### Additional Comments
-- None
