@@ -38,7 +38,7 @@
 - Day 7 - Wed 11/3
 - Day 8 - Thu 11/4
 - Day 9 - Fri 11/5
-> Joshua mentor mtg 4-5
+> Joshua mentor mtg 4-5, or invite to group work?
 - Day 10 - Sat 11/6
 > 10:30-1: work
 >
