@@ -1,23 +1,26 @@
-Project submission:
+### Project submission
 
-https://docs.google.com/spreadsheets/d/11TCQtSl_DLo5IaX7ATw3A6uPL-rWQzyxUiT1KghqSKg/edit#gid=0
+* https://docs.google.com/spreadsheets/d/11TCQtSl_DLo5IaX7ATw3A6uPL-rWQzyxUiT1KghqSKg/edit#gid=0
 
-Wireframe:
+### Wireframe
 
-https://www.figma.com/file/qCJJsersub4N9z8DFRG2yT/findfriends
+* https://www.figma.com/file/qCJJsersub4N9z8DFRG2yT/findfriends
 
-https://www.figma.com/file/DIQnj5bwcXWdfNrkUvLKcC/Landing-Page?node-id=0%3A1
+* https://www.figma.com/file/DIQnj5bwcXWdfNrkUvLKcC/Landing-Page?node-id=0%3A1
 
-Fonts:
+### Fonts
 
-Palettes:
 
-Design Inspo:
+### Palettes
 
-Database structure: 
 
-https://docs.google.com/spreadsheets/d/1BdQeNfdswrX6uQiF7L86WujnqT8U8nTGiEeHsy-3z_0/edit#gid=0
+### Design Inspo
 
-Spec:
 
-https://frontend.turing.edu/projects/module-3/stretch.html
+### Database structure
+
+* https://docs.google.com/spreadsheets/d/1BdQeNfdswrX6uQiF7L86WujnqT8U8nTGiEeHsy-3z_0/edit#gid=0
+
+### Spec
+
+* https://frontend.turing.edu/projects/module-3/stretch.html
