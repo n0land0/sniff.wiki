@@ -7,16 +7,20 @@
 (All times MT)
 - Day 1 - Thu 10/28
 - Day 2 - Fri 10/29
-- Day 3 - Sat 10/30 - Joshua unavail?
+- Day 3 - Sat 10/30
+>  Joshua unavail? Paul & Nolan do whatever
+>
+> Self-study: 
+
 - Day 4 - Sun 10/31
 > 10:30-1: work
-
+>
 > 1-4: break
-
+>
 > 4-6: work
-
+>
 > 6-7: dinner
-
+>
 > 7-10: work
 - Day 5 - Mon 11/1
 - Day 6 - Tue 11/2
