@@ -8,11 +8,14 @@
 - Day 1 - Thu 10/28
 - Day 2 - Fri 10/29
 > 5-10: work
+>
 > Tasks: UI for /findfriends page, start Express endpoints
 
 - Day 3 - Sat 10/30
 > Joshua unavail? Paul & Nolan do whatever
+>
 > Tasks: learning Postgres & Knex, hooking up database to Express back-end
+>
 > Self-study: Postgres & Knex
 > Message Joshua with summary of work done, plan for Sunday
 
