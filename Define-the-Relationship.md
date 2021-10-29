@@ -5,23 +5,23 @@
 
 ### Schedule
 (All times MT)
-Day 1 - Thu 10/28
-Day 2 - Fri 10/29
-Day 3 - Sat 10/30 - Joshua unavail?
-Day 4 - Sun 10/31
+- Day 1 - Thu 10/28
+- Day 2 - Fri 10/29
+- Day 3 - Sat 10/30 - Joshua unavail?
+- Day 4 - Sun 10/31
  - 10:30-1: work
  - 1-4: break
  - 4-6: work
  - 6-7: dinner
  - 7-10: work
-Day 5 - Mon 11/1
-Day 6 - Tue 11/2
-Day 7 - Wed 11/3
-Day 8 - Thu 11/4
-Day 9 - Fri 11/5
-Day 10 - Sat 11/6
-Day 11 - Sun 11/7
-Day 12 - Mon 11/8 - Project due @9pm
+- Day 5 - Mon 11/1
+- Day 6 - Tue 11/2
+- Day 7 - Wed 11/3
+- Day 8 - Thu 11/4
+- Day 9 - Fri 11/5
+- Day 10 - Sat 11/6
+- Day 11 - Sun 11/7
+- Day 12 - Mon 11/8 - Project due @9pm
 
 ### Communication
 - Asynchronous: Slack messages; keep other member in the loop if working independently to avoid duplication of effort
