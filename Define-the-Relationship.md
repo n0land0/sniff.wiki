@@ -7,12 +7,18 @@
 (All times MT)
 - Day 1 - Thu 10/28
 - Day 2 - Fri 10/29
+> 5-10: work
+> Tasks: UI for /findfriends page, start Express endpoints
+
 - Day 3 - Sat 10/30
->  Joshua unavail? Paul & Nolan do whatever
->
-> Self-study: 
+> Joshua unavail? Paul & Nolan do whatever
+> Tasks: learning Postgres & Knex, hooking up database to Express back-end
+> Self-study: Postgres & Knex
+> Message Joshua with summary of work done, plan for Sunday
 
 - Day 4 - Sun 10/31
+> Tasks: Joshua go through repo before standup; finish database and Express
+>
 > 10:30-1: work
 >
 > 1-4: break
@@ -23,13 +29,34 @@
 >
 > 7-10: work
 - Day 5 - Mon 11/1
+> 
 - Day 6 - Tue 11/2
 - Day 7 - Wed 11/3
 - Day 8 - Thu 11/4
 - Day 9 - Fri 11/5
 - Day 10 - Sat 11/6
-- Day 11 - Sun 11/7
-- Day 12 - Mon 11/8 - Project due @9pm
+> 10:30-1: work
+>
+> 1-4: break
+>
+> 4-6: work
+>
+> 6-7: dinner
+>
+> 7-10: work
+- Day 11 - Sun 11/7 - 
+> 10:30-1: work
+>
+> 1-4: break
+>
+> 4-6: work
+>
+> 6-7: dinner
+>
+> 7-10: work
+- Day 12 - Mon 11/8
+> Refactoring
+> Project due @9pm
 
 ### Communication
 - Asynchronous: Slack messages; keep other member in the loop if working independently to avoid duplication of effort
