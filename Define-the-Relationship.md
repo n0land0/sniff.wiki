@@ -1,0 +1,62 @@
+### Group Members
+- Paul Chambers
+- Joshua Benefield
+- Nolan Caine
+
+### Schedule
+(All times MT)
+Day 1 - Thu 10/28
+Day 2 - Fri 10/29
+Day 3 - Sat 10/30
+Day 4 - Sun 10/31
+Day 5 - Mon 11/1
+Day 6 - Tue 11/2
+Day 7 - Wed 11/3
+Day 8 - Thu 11/4
+Day 9 - Fri 11/5
+Day 10 - Sat 11/6
+Day 11 - Sun 11/7
+Day 12 - Mon 11/8
+
+### Communication
+- Asynchronous: Slack messages; keep other member in the loop if working independently to avoid duplication of effort
+- Meetings: Zoom calls
+- Decisions: Consensus through discussion; otherwise, whoever feels strongest about the issue
+
+### Workload
+- Both partners should understand and feel comfortable with the code before moving on to the next iteration
+- MVP is priority, but go above and beyond if time allows
+- Maybe finish early and work on another unique project
+
+### Workflow
+- If an issue isn't of immediate importance, throw on 'later' list
+- Attempt unit testing (and pseudocoding if necessary) before coding to outline and document work
+- Use atomic commits
+- Name branches `feature/`, `refactor/` or `fix/` and name or description of iteration in kebab casing
+- Use PR template and review each other's code
+- Reviewer will fetch and review code locally before approving the merge
+
+### Breaks
+- Default pom length of 30 minutes, with up to 10-minute extension if in flow
+- Take poms together
+- Feel free to request an off-schedule break when needed
+- If close to finishing a major workflow item (PR, commit, etc.), before break, aim to finish and set up for next work block
+
+### Feedback
+- DTR check-in every three days (Sat 10/16, Tue 10/19, Fri 10/22)
+- Check in before each work session regarding things to change/improve to make the partnership better
+
+### Productive Work
+- Anyone can ask the group to pause and reconsider the necessity of the current task or the time being spent on it
+- If stuck for a whole pom, we will reach out for help (sooner rather than later)
+
+### Growth Mindset
+- Both partners want to get hands dirty in all technologies and techniques required in the project, and possibly move on to a second project
+- Strategize and plan out work before implementing
+
+### Project Management Tools
+- GitHub Projects
+- Figma
+
+### Additional Comments
+- None
