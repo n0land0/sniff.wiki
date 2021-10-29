@@ -32,11 +32,13 @@
 >
 > 7-10: work
 - Day 5 - Mon 11/1
-> 
+> 2-6: work
 - Day 6 - Tue 11/2
+> Nolan mentor mtg 5-6:30
 - Day 7 - Wed 11/3
 - Day 8 - Thu 11/4
 - Day 9 - Fri 11/5
+> Joshua mentor mtg 4-5
 - Day 10 - Sat 11/6
 > 10:30-1: work
 >
