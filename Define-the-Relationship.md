@@ -50,7 +50,7 @@
 >
 > Schedule: 5:30-7, 8-10
 >
-> Tasks: Start styling (responsive), time for unforeseen problem areas
+> Tasks: Start styling (responsive), fleshing out data set, time for unforeseen problem areas
 
 - Day 9 - Fri 11/5
 > Joshua mentor mtg 4-5, or invite to group work?
