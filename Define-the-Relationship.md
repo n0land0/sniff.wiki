@@ -31,20 +31,34 @@
 > 6-7: dinner
 >
 > 7-10: work
+
 - Day 5 - Mon 11/1
 > 2-6: work
+>
 > Tasks: 
+
 - Day 6 - Tue 11/2
 > Nolan mentor mtg 5-6:30
 >
-> Tasks: 
+> Tasks: Deploy database, deploy frontend, use existing Heroku links for API in fetch calls, clean up Express files
 - Day 7 - Wed 11/3
-> Tasks: 
+> Schedule: 4-6, 7-10
+>
+> Tasks: Replace missing Dashboard Playdates, write Cypress test suite from MVP user stories
 - Day 8 - Thu 11/4
-> Tasks: 
+> Joshua pebble mtg 4-5
+>
+> Schedule: 5:30-7, 8-10
+>
+> Tasks: Start styling (responsive), time for unforeseen problem areas
+
 - Day 9 - Fri 11/5
 > Joshua mentor mtg 4-5, or invite to group work?
-> Tasks: 
+>
+> Schedule: 4-5 Matthew joining, 5-6:30, 8-10
+>
+> Tasks: Reassess progress for weekend schedule - choose extension(s)
+
 - Day 10 - Sat 11/6
 > Tasks: 
 >
