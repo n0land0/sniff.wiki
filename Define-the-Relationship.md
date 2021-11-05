@@ -52,12 +52,39 @@
 >
 > Tasks: Start styling (responsive), fleshing out data set to 20ish users, time for unforeseen problem areas
 
+
+### WEEKEND GOALS
+- Finish styling
+> Convert to SCSS
+- Cancel playdates functionality
+> Create DELETE endpoint
+>
+> Write behavior for Cancel button in Playdate component
+- Add Google Maps
+> Put map in Profile with pins for dog parks and user locations
+>
+> Maybe also pins in findfriends for users instead of cards?
+- Reaches:
+> Login
+>
+> Context API
+>
+> Convert appointments array from nested JSON to separate reference table
+- Stay on Zoom when working async, be available to take messages in real time
+- Come together for PRs/merges
+
 - Day 9 - Fri 11/5
-> Joshua mentor mtg 4-5, or invite to group work?
+> 4-5 Matthew joining - ask about our Express backend, glides in React, high-level wrapup
 >
-> Schedule: 4-5 Matthew joining, 5-6:30, 8-10
+> 5-10 - work async on Zoom
 >
-> Tasks: Reassess progress for weekend schedule - choose extension(s)
+> Tasks:
+>
+> Joshua - start on DELETE endpoint
+>
+> Paul - install react-sass & convert stylesheets to .scss
+>
+> Nolan - install maps pkg, create account to use maps API
 
 - Day 10 - Sat 11/6
 > Tasks: 
